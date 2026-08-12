@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#hero {
+    background-image: url("../img/portada.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0;
+    min-height: 500px;
+}
+
+#hero h1 {
+    text-align: center;
+    font-weight: bold;
+}
+
+#servicios {
+    padding: 70px 0;
+    background-color: gray;
+}
+
+.icons {
+    font-size: 45px;
+    color: #0875d1;
+    margin-bottom: 15px;
+}
+
+#servicios h2 {
+    font-size: 20px;
+}
+
+#servicios p {
+    color: #777;
+    font-size: 14px;
+}
+
+#suscribir{
+     background-image: url("../img/portada.jpg");
+}
